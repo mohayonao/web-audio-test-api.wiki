@@ -12,4 +12,3 @@ http://www.w3.org/TR/webaudio/#AudioNode-section
 #### $name
 #### $context
 #### $inputs
-#### toJson()
