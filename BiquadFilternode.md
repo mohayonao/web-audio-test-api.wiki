@@ -16,21 +16,21 @@ http://www.w3.org/TR/webaudio/#BiquadFilterNode
   "name": "BiquadFilterNode",
   "type": "lowpass",
   "frequency": {
-    value: 350,
-    inputs: []
+    "value": 350,
+    "inputs": []
   },
   "detune": {
-    value: 0,
-    inputs: []
+    "value": 0,
+    "inputs": []
   },
   "Q": {
-    value: 1,
-    inputs: []
+    "value": 1,
+    "inputs": []
   },
   "gain": {
-    value: 0,
-    inputs: []
+    "value": 0,
+    "inputs": []
   },
-  inputs: []
+  "inputs": []
 }
 ```
