@@ -14,3 +14,11 @@ http://www.w3.org/TR/webaudio/#AudioParam
 #### $inputs
 #### $events
 #### $valutAtTime(t)
+
+## JSON
+```javascript
+{
+  "value": value,
+  "inputs": []
+}
+```
