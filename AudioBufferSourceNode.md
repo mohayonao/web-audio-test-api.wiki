@@ -12,7 +12,14 @@ http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
 
 ## Test API Interfaces
 #### $state
-#### $stateAtTime(t)
+The state of current time. 
+  - `UNSCHEDULED`
+  - `SCHEDULED`
+  - `PLAYING`
+  - `FINISHED`
+
+#### $stateAtTime(when)
+The state of `when`
 
 ## JSON
 ```javascript
