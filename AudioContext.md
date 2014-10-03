@@ -29,8 +29,13 @@ http://www.w3.org/TR/webaudio/#AudioContext-section
 #### $name
 #### $context
 #### $process(duration)
+Advance audio processing with the specified duration.
+
 #### $processTo(time)
+Advance audio processing to the specified time. `time` format should be `MM:SS.sss`
+
 #### $reset()
+Reset this context.
 
 ## JSON
 ```javascript
