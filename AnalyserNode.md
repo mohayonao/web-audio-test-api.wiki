@@ -16,10 +16,10 @@ http://www.w3.org/TR/webaudio/#AnalyserNode
 ```javascript
 {
   "name": "AnalyserNode",
-  "fftSize": fftSize,
-  "minDecibels": minDecibels,
-  "maxDecibels": maxDecibels,
-  "smoothingTimeConstant": smoothingTimeConstant,
+  "fftSize": 2048,
+  "minDecibels": -100,
+  "maxDecibels": 30,
+  "smoothingTimeConstant": 0.8,
   "inputs": []
 }
 ```
