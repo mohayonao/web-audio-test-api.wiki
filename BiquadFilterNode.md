@@ -11,7 +11,7 @@ _Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 - `getFrequencyResponse(frequencyHz: Float32Array, magResponse: Float32Array, phaseResponse: Float32Array): void`
 
 ## Test API
-_Inherits test API from its parent, [AudioNode](AudioNode#properties)._
+_Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
 
 ### JSON
 ```javascript
