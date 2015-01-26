@@ -1,6 +1,5 @@
-http://www.w3.org/TR/webaudio/#BiquadFilterNode
-
 ## Properties
+_Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `type: enum { "lowpass", "highpass", "bandpass", "lowshelf", "highshelf", "peaking", "notch", "allpass" }`
 - `frequency: AudioParam` _readonly_
 - `detune: AudioParam` _readonly_
@@ -8,9 +7,11 @@ http://www.w3.org/TR/webaudio/#BiquadFilterNode
 - `gain: AudioParam` _readonly_
 
 ## Methods
+_Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 - `getFrequencyResponse(frequencyHz: Float32Array, magResponse: Float32Array, phaseResponse: Float32Array): void`
 
 ## Test API
+_Inherits test API from its parent, [AudioNode](AudioNode#properties)._
 
 ### JSON
 ```javascript
@@ -36,3 +37,7 @@ http://www.w3.org/TR/webaudio/#BiquadFilterNode
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#BiquadFilterNode
+- https://developer.mozilla.org/docs/Web/API/BiquadFilterNode
