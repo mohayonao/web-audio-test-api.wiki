@@ -10,5 +10,5 @@ http://www.w3.org/TR/webaudio/#AudioListener
 - `setVelocity(x: number, y: number, z: number): void`
 
 ## Test API
-- `$name: string`
-- `$context: AudioContext`
+- `$name: string` _readonly_
+- `$context: AudioContext` _readonly_
