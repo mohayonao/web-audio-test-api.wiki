@@ -1,11 +1,14 @@
-http://www.w3.org/TR/webaudio/#GainNode
-
 ## Properties
+_Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `gain: AudioParam` _readonly_
 
-## Test API
+## Methods
+_Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 
-## JSON
+## Test API
+_Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
+
+### JSON
 ```javascript
 {
   "name": "GainNode",
@@ -16,3 +19,7 @@ http://www.w3.org/TR/webaudio/#GainNode
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#GainNode
+- https://developer.mozilla.org/docs/Web/API/GainNode
