@@ -1,8 +1,6 @@
 http://www.w3.org/TR/webaudio/#MediaStreamAudioDestinationNode
 
-## API Interfaces
-
-## Test API Interfaces
+## Test API
 
 ## JSON
 ```javascript
