@@ -9,7 +9,7 @@ http://www.w3.org/TR/webaudio/#AudioNode-section
 - `channelInterpretation: enum { "speakers", "discrete" }`
 
 ## Methods
-- `connect(destination: AudioNode|AudioParam, [output:number], [input:number]): void`
+- `connect(destination: AudioNode | AudioParam, [output:number], [input:number]): void`
 - `disconnect([output: number]): void`
 
 ## Test API
