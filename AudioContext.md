@@ -1,5 +1,3 @@
-http://www.w3.org/TR/webaudio/#AudioContext-section
-
 ## Properties
 - `destination: AudioDestination` _readonly_
 - `sampleRate: number` _readonly_
@@ -7,6 +5,7 @@ http://www.w3.org/TR/webaudio/#AudioContext-section
 - `listener: AudioListener` _readonly_
 
 ## Methods
+_Also implements methods from the interface [EventTarget](https://developer.mozilla.org/docs/Web/API/EventTarget)._
 - `createBuffer(numberOfChannels: number, length: number, sampleRate: number): AudioBuffer`
 - `decodeAudioData(audioData: ArrayBuffer, successCallback: function, errorCallback: function): void`
 - `createBufferSource(): AudioBufferSource`
@@ -31,11 +30,8 @@ http://www.w3.org/TR/webaudio/#AudioContext-section
 - `$name: string` _readonly_
 - `$context: AudioContext` _readonly_
 - `$process(duration: number): void`
-  - Advance audio processing with the specified duration.
 - `$processTo(time: string): void`
-  - Advance audio processing to the specified time. `time` format should be `MM:SS.sss`
 - `$reset(): void`
-  - Reset this context
 
 ### JSON
 ```javascript
@@ -44,3 +40,7 @@ http://www.w3.org/TR/webaudio/#AudioContext-section
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#AudioContext
+- https://developer.mozilla.org/docs/Web/API/AudioContext
