@@ -1,12 +1,12 @@
 http://www.w3.org/TR/webaudio/#DelayNode
 
-## API Interfaces
-#### delayTime
+## Properties
+- `delayTime: AudioParam` _readonly_
 
-## Test API Interfaces
-#### $maxDelayTime
+## Test API
+- `$maxDelayTime: number` _readonly_
 
-## JSON
+### JSON
 ```javascript
 {
   "name": "DelayNode",
