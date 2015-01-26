@@ -13,7 +13,7 @@ http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
 - `stop([when: number]): void`
 
 ## Test API
-- `$state: string`
+- `$state: string` _readonly_
   - The state of current time. 
   - `UNSCHEDULED` / `SCHEDULED` / `PLAYING` / `FINISHED`
 - `$stateAtTime(when: number): string`
