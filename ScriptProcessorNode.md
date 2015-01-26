@@ -1,12 +1,10 @@
 http://www.w3.org/TR/webaudio/#ScriptProcessorNode-section
 
-## API Interfaces
-#### numberOfInputChannels
-#### numberOfOutputChannels
-#### bufferSize
-#### onaudioprocess
+## Properties
+- `bufferSize: number` _readonly_
+- `onaudioprocess: function|null`
 
-## Test API Interfaces
+## Test API
 
 ## JSON
 ```javascript
