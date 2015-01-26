@@ -1,5 +1,3 @@
-http://www.w3.org/TR/webaudio/#AudioListener
-
 ## Properties
 - `dopplerFactor: number`
 - `speedOfSound: number`
@@ -12,3 +10,7 @@ http://www.w3.org/TR/webaudio/#AudioListener
 ## Test API
 - `$name: string` _readonly_
 - `$context: AudioContext` _readonly_
+
+## References
+- http://www.w3.org/TR/webaudio/#AudioListener
+- https://developer.mozilla.org/docs/Web/API/AudioListener
