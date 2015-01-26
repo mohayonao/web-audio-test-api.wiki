@@ -13,7 +13,7 @@ _Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 - `stop([when: number]): void`
 
 ## Test API
-_Inherits test API from its parent, [AudioNode](AudioNode#properties)._
+_Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
 - `$state: string` _readonly_
   - The state of current time. 
   - `UNSCHEDULED` / `SCHEDULED` / `PLAYING` / `FINISHED`
@@ -38,5 +38,5 @@ _Inherits test API from its parent, [AudioNode](AudioNode#properties)._
 ```
 
 ## References
-- http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
+- http://www.w3.org/TR/webaudio/#AudioBufferSourceNode
 - https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode
