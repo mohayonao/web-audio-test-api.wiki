@@ -6,5 +6,5 @@ http://www.w3.org/TR/webaudio/#AudioProcessingEvent-section
 - `outputBuffer: AudioBuffer`
 
 ## Test API
-- `$name: string`
-- `$node: AudioNode`
+- `$name: string` _readonly_
+- `$node: AudioNode` _readonly_
