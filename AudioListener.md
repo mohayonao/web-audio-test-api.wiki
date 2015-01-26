@@ -1,12 +1,14 @@
 http://www.w3.org/TR/webaudio/#AudioListener
 
-## API Interfaces
-#### dopplerFactor
-#### speedOfSound
-#### setPosition(x, y, z)
-#### setOrientation(x, y, z, xUp, yUp, zUp)
-#### setVelocity(x, y, z)
+## Properties
+- `dopplerFactor: number`
+- `speedOfSound: number`
 
-## Test API Interfaces
-#### $name
-#### $context
+## Methods
+- `setPosition(x: number, y: number, z: number): void`
+- `setOrientation(x: number, y: number, z: number, xUp: number, yUp: number, zUp: number): void`
+- `setVelocity(x: number, y: number, z: number): void`
+
+## Test API
+- `$name: string`
+- `$context: AudioContext`
