@@ -1,7 +1,10 @@
 http://www.w3.org/TR/webaudio/#AudioProcessingEvent-section
 
-## API Interfaces
+## Properties
+- `playbackTime: number`
+- `inputBuffer: AudioBuffer`
+- `outputBuffer: AudioBuffer`
 
-## Test API Interfaces
-#### $name
-#### $node
+## Test API
+- `$name: string`
+- `$node: AudioNode`
