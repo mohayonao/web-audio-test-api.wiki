@@ -29,4 +29,4 @@ _Inherits test API from its parent, [AudioNode](AudioNode#properties)._
 
 ## References
 - http://www.w3.org/TR/webaudio/#AnalyserNode
-- https://developer.mozilla.org/ja/docs/Web/API/AnalyserNode
+- https://developer.mozilla.org/docs/Web/API/AnalyserNode
