@@ -1,28 +1,27 @@
 http://www.w3.org/TR/webaudio/#AudioParam
 
-## API Interfaces
-#### name
-#### defaultValue
-#### minValue
-#### maxValue
-#### value
-#### setValueAtTime(value, startTime)
-#### linearRampToValueAtTime(value, endTime)
-#### exponentialRampToValueAtTime(value, endTime)
-#### setTargetAtTime(target, startTime, timeConstant)
-#### setValueCurveAtTime(values, startTime, duration)
-#### cancelScheduledValues(startTime)
+## Properties
+- `value: number`
+- `defaultValue: number` _readonly_
 
-## Test API Interfaces
-#### $name
-#### $context
-#### $node
-#### $inputs
-#### $events
-#### $valutAtTime(when)
-Return the value at the specified time.
+## Methods
+- `setValueAtTime(value: number, startTime: number): void`
+- `linearRampToValueAtTime(value: number, endTime: number): void`
+- `exponentialRampToValueAtTime(value: number, endTime: number): void`
+- `setTargetAtTime(target: number, startTime: number, timeConstant: number): void`
+- `setValueCurveAtTime(values: Float32Array, startTime: number, duration: number): void`
+- `cancelScheduledValues(startTime: number): void`
 
-## JSON
+## Test API
+- `$name: stirng`
+- `$context: AudioContext`
+- `$node: AudioNode`
+- `$inputs: AudioNode[]`
+- `$events: object[]`
+- `$valutAtTime(when: number): number`
+  - Return the value at the specified time.
+
+### JSON
 ```javascript
 {
   "value": value,
