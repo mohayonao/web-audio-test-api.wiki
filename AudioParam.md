@@ -13,11 +13,11 @@ http://www.w3.org/TR/webaudio/#AudioParam
 - `cancelScheduledValues(startTime: number): void`
 
 ## Test API
-- `$name: stirng`
-- `$context: AudioContext`
-- `$node: AudioNode`
-- `$inputs: AudioNode[]`
-- `$events: object[]`
+- `$name: stirng` _readonly_
+- `$context: AudioContext` _readonly_
+- `$node: AudioNode` _readonly_
+- `$inputs: AudioNode[]` _readonly_
+- `$events: object[]` _readonly_
 - `$valutAtTime(when: number): number`
   - Return the value at the specified time.
 
