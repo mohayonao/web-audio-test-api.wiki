@@ -1,6 +1,5 @@
-http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
-
 ## Properties
+_Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `buffer: AudioBuffer | null`
 - `playbackRate: AudioParam` _readonly_
 - `loop: boolean`
@@ -9,10 +8,12 @@ http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
 - `onended: function | null`
 
 ## Methods
+_Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 - `start([when: number], [offset: number], [duration: number]): void`
 - `stop([when: number]): void`
 
 ## Test API
+_Inherits test API from its parent, [AudioNode](AudioNode#properties)._
 - `$state: string` _readonly_
   - The state of current time. 
   - `UNSCHEDULED` / `SCHEDULED` / `PLAYING` / `FINISHED`
@@ -35,3 +36,7 @@ http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
+- https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode
