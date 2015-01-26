@@ -1,6 +1,5 @@
-http://www.w3.org/TR/webaudio/#PannerNode-section
-
 ## Properties
+_Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `panningModel: enum { "equalpower", "HRTF" }`
 - `distanceModel: enum { "linear", "inverse", "exponential" }`
 - `refDistance: number`
@@ -11,11 +10,13 @@ http://www.w3.org/TR/webaudio/#PannerNode-section
 - `coneOuterGain: number`
 
 ## Methods
+_Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 - `setPosition(x: number, y: number, z: number): void`
 - `setOrientation(x: number, y: number, z: number): void`
 - `setVelocity(x: number, y: number, z: number): void`
 
 ## Test API
+_Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
 
 ### JSON
 ```javascript
@@ -32,3 +33,7 @@ http://www.w3.org/TR/webaudio/#PannerNode-section
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#PannerNode
+- https://developer.mozilla.org/docs/Web/API/PannerNode
