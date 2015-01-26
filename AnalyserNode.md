@@ -13,7 +13,7 @@ _Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 - `getByteTimeDomainData(array: Uint8Array): void`
 
 ## Test API
-_Inherits test API from its parent, [AudioNode](AudioNode#properties)._
+_Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
 
 ### JSON
 ```javascript
