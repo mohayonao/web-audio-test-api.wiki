@@ -1,27 +1,26 @@
 http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
 
-## API Interfaces
-#### buffer
-#### playbackRate
-#### loop
-#### loopStart
-#### loopEnd
-#### onended
-#### start(when, offset, duration)
-#### stop(when)
+## Properties
+- `buffer: AudioBuffer|null`
+- `playbackRate: AudioParam` _readonly_
+- `loop: boolean`
+- `loopStart: number`
+- `loopEnd: number`
+- `onended: function|null`
 
-## Test API Interfaces
-#### $state
-The state of current time. 
-  - `UNSCHEDULED`
-  - `SCHEDULED`
-  - `PLAYING`
-  - `FINISHED`
+## Methods
+- `start([when: number], [offset: number], [duration: number]): void`
+- `stop([when: number]): void`
 
-#### $stateAtTime(when)
-The state of `when`
+## Test API
+- `$state: string`
+  - The state of current time. 
+  - `UNSCHEDULED` / `SCHEDULED` / `PLAYING` / `FINISHED`
+- `$stateAtTime(when: number): string`
+  - The state of `when`
+  - `UNSCHEDULED` / `SCHEDULED` / `PLAYING` / `FINISHED`
 
-## JSON
+### JSON
 ```javascript
 {
   "name": "AudioBufferSourceNode",
