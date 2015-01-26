@@ -1,6 +1,5 @@
-http://www.w3.org/TR/webaudio/#DynamicsCompressorNode
-
 ## Properties
+_Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `threshold: AudioParam` _readonly_
 - `knee: AudioParam` _readonly_
 - `ratio: AudioParam` _readonly_
@@ -8,9 +7,13 @@ http://www.w3.org/TR/webaudio/#DynamicsCompressorNode
 - `attack: AudioParam` _readonly_
 - `release: AudioParam` _readonly_
 
-## Test API
+## Methods
+_Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 
-## JSON
+## Test API
+_Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
+
+### JSON
 ```javascript
 {
   "name": "DynamicsCompressorNode",
@@ -37,3 +40,7 @@ http://www.w3.org/TR/webaudio/#DynamicsCompressorNode
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#DynamicsCompressorNode
+- https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode
