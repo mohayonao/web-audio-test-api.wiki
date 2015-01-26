@@ -1,16 +1,18 @@
 http://www.w3.org/TR/webaudio/#BiquadFilterNode
 
-## API Interfaces
-#### type
-#### frequency
-#### detune
-#### Q
-#### gain
-#### getFrequencyResponse(frequencyHz, magResponse, phaseResponse)
+## Properties
+- `type: enum { "lowpass", "highpass", "bandpass", "lowshelf", "highshelf", "peaking", "notch", "allpass" }`
+- `frequency: AudioParam` _readonly_
+- `detune: AudioParam` _readonly_
+- `Q: AudioParam` _readonly_
+- `gain: AudioParam` _readonly_
 
-## Test API Interfaces
+## Methods
+- `getFrequencyResponse(frequencyHz: Float32Array, magResponse: Float32Array, phaseResponse: Float32Array): void`
 
-## JSON
+## Test API
+
+### JSON
 ```javascript
 {
   "name": "BiquadFilterNode",
