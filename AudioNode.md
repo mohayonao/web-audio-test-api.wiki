@@ -13,6 +13,6 @@ http://www.w3.org/TR/webaudio/#AudioNode-section
 - `disconnect([output: number]): void`
 
 ## Test API
-- `$name: string`
-- `$context: AudioContext`
-- `$inputs: AudioNode[]`
+- `$name: string` _readonly_
+- `$context: AudioContext` _readonly_
+- `$inputs: AudioNode[]` _readonly_
