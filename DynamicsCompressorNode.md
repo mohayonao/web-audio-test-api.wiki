@@ -1,14 +1,14 @@
 http://www.w3.org/TR/webaudio/#DynamicsCompressorNode
 
-## API Interfaces
-#### threshold
-#### knee
-#### ratio
-#### reduction
-#### attack
-#### release
+## Properties
+- `threshold: AudioParam` _readonly_
+- `knee: AudioParam` _readonly_
+- `ratio: AudioParam` _readonly_
+- `reduction: AudioParam` _readonly_
+- `attack: AudioParam` _readonly_
+- `release: AudioParam` _readonly_
 
-## Test API Interfaces
+## Test API
 
 ## JSON
 ```javascript
@@ -24,10 +24,6 @@ http://www.w3.org/TR/webaudio/#DynamicsCompressorNode
   },
   "ratio": {
     "value": 12,
-    "inputs": []
-  },
-  "reduction": {
-    "value": 0,
     "inputs": []
   },
   "attack": {
