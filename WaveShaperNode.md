@@ -1,10 +1,10 @@
 http://www.w3.org/TR/webaudio/#dfn-WaveShaperNode
 
-## API Interfaces
-#### curve
-#### oversample
+## Properties
+- `curve: Float32Array|curve`
+- `oversample: enum { "none", "2x", "4x" }`
 
-## Test API Interfaces
+## Test API
 
 ## JSON
 ```javascript
