@@ -1,21 +1,23 @@
 http://www.w3.org/TR/webaudio/#PannerNode-section
 
-## API Interfaces
-#### panningModel
-#### distanceModel
-#### refDistance
-#### maxDistance
-#### rolloffFactor
-#### coneInnerAngle
-#### coneOuterAngle
-#### coneOuterGain
-#### setPosition(x, y, z)
-#### setOrientation(x, y, z)
-#### setVelocity(x, y, z)
+## Properties
+- `panningModel: enum { "equalpower", "HRTF" }`
+- `distanceModel: enum { "linear", "inverse", "exponential" }`
+- `refDistance: number`
+- `maxDistance: number`
+- `rolloffFactor: number`
+- `coneInnerAngle: number`
+- `coneOuterAngle: number`
+- `coneOuterGain: number`
 
-## Test API Interfaces
+## Methods
+- `setPosition(x: number, y: number, z: number): void`
+- `setOrientation(x: number, y: number, z: number): void`
+- `setVelocity(x: number, y: number, z: number): void`
 
-## JSON
+## Test API
+
+### JSON
 ```javascript
 {
   "name": "PannerNode",
