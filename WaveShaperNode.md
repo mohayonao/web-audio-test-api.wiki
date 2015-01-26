@@ -6,7 +6,7 @@ http://www.w3.org/TR/webaudio/#dfn-WaveShaperNode
 
 ## Test API
 
-## JSON
+### JSON
 ```javascript
 {
   "name": "WaveShaperNode",
