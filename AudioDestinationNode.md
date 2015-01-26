@@ -1,11 +1,11 @@
 http://www.w3.org/TR/webaudio/#AudioDestinationNode
 
-## API Interfaces
-#### maxChannelCount
+## Properties
+- `maxChannelCount: number` _readonly_
 
-## Test API Interfaces
+## Test API
 
-## JSON
+### JSON
 ```javascript
 {
   "name": "AudioDestinationNode",
