@@ -4,7 +4,7 @@ http://www.w3.org/TR/webaudio/#OscillatorNode-section
 - `type: enum { "sine", "square", "sawtooth", "triangle", "custom" }`
 - `frequency: AudioParam`
 - `detune: AudioParam`
-- `onended: function|null`
+- `onended: function | null`
 
 ## Methods
 - `start([when: number]): void`
