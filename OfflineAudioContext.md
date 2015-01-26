@@ -1,10 +1,12 @@
 http://www.w3.org/TR/webaudio/#OfflineAudioContext-section
 
-## API Interfaces
-#### oncomplete
-#### startRendering()
+## Properties
+- `oncomplete: function|null`
 
-## Test API Interfaces
+## Methods
+- `startRendering(): void`
+
+## Test API
 
 ## JSON
 ```javascript
