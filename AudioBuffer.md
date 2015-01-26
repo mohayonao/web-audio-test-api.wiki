@@ -1,15 +1,17 @@
 http://www.w3.org/TR/webaudio/#AudioBuffer
 
-## API Interfaces
-#### sampleRate
-#### length
-#### duration
-#### numberOfChannels
-#### getChannelData(channel)
+## Properties
+- `sampleRate: number` _readonly_
+- `length: number` _readonly_
+- `duration: number` _readonly_
+- `numberOfChannels: number` _readonly_
 
-## Test API Interfaces
+## Methods
+- `getChannelData(channel: number): Float32Array`
 
-## JSON
+## Test API
+
+### JSON
 ```javascript
 {
   "name": "AudioBuffer",
