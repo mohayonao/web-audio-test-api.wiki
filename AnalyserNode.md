@@ -1,6 +1,5 @@
-http://www.w3.org/TR/webaudio/#AnalyserNode
-
 ## Properties
+_Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `fftSize: number`
 - `frequencyBinCount: number` _readonly_
 - `minDecibels: number`
@@ -8,11 +7,13 @@ http://www.w3.org/TR/webaudio/#AnalyserNode
 - `smoothingTimeConstant: number`
 
 ## Methods
+_Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 - `getFloatFrequencyData(array: Float32Array): void`
 - `getByteFrequencyData(array: Uint8Array): void`
 - `getByteTimeDomainData(array: Uint8Array): void`
 
 ## Test API
+_Inherits test API from its parent, [AudioNode](AudioNode#properties)._
 
 ### JSON
 ```javascript
@@ -25,3 +26,7 @@ http://www.w3.org/TR/webaudio/#AnalyserNode
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#AnalyserNode
+- https://developer.mozilla.org/ja/docs/Web/API/AnalyserNode
