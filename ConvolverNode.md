@@ -1,12 +1,12 @@
 http://www.w3.org/TR/webaudio/#ConvolverNode-section
 
 ## API Interfaces
-#### buffer
-#### normalize
+- `buffer: AudioBuffer|null`
+- `normalize: boolean`
 
-## Test API Interfaces
+## Test API
 
-## JSON
+### JSON
 ```javascript
 {
   "name": "ConvolverNode",
