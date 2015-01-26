@@ -6,7 +6,7 @@ _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 ## Methods
 _Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 
-## API Interfaces
+## Test API
 _Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
 
 ### JSON
