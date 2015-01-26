@@ -1,10 +1,8 @@
 http://www.w3.org/TR/webaudio/#ChannelSplitterNode-section
 
-## API Interfaces
+## Test API
 
-## Test API Interfaces
-
-## JSON
+### JSON
 ```
 {
   "name": "ChannelSplitterNode",
