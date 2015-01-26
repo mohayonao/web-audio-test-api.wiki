@@ -1,15 +1,22 @@
-http://www.w3.org/TR/webaudio/#ScriptProcessorNode-section
-
 ## Properties
+_Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `bufferSize: number` _readonly_
 - `onaudioprocess: function | null`
 
-## Test API
+## Methods
+_Inherits methods from its parent, [AudioNode](AudioNode#methods)._
 
-## JSON
+## Test API
+_Inherits test API from its parent, [AudioNode](AudioNode#test-api)._
+
+### JSON
 ```javascript
 {
   "name": "ScriptProcessorNode",
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#ScriptProcessorNode
+- https://developer.mozilla.org/docs/Web/API/ScriptProcessorNode
