@@ -1,7 +1,7 @@
 http://www.w3.org/TR/webaudio/#ConvolverNode-section
 
 ## API Interfaces
-- `buffer: AudioBuffer|null`
+- `buffer: AudioBuffer | null`
 - `normalize: boolean`
 
 ## Test API
