@@ -1,43 +1,43 @@
 http://www.w3.org/TR/webaudio/#AudioContext-section
 
-## API Interfaces
-#### destination
-#### sampleRate
-#### currentTime
-#### listener
-#### createBuffer(numberOfChannels, length, sampleRate)
-#### decodeAudioData(audioData, successCallback, errorCallback)
-#### createBufferSource()
-#### createMediaElementSource()
-#### createMediaStreamSource()
-#### createMediaStreamDestination()
-#### createScriptProcessor(bufferSize, numberOfInputChannels, numberOfOutputChannels)
-#### createAnalyser()
-#### createGain()
-#### createDelay()
-#### createBiquadFilter()
-#### createWaveShaper()
-#### createPanner()
-#### createConvolver()
-#### createChannelSplitter()
-#### createChannelMerger()
-#### createDynamicsCompressor()
-#### createOscillator()
-#### createPeriodicWave(real, imag)
+## Properties
+- `destination: AudioDestination` _readonly_
+- `sampleRate: number` _readonly_
+- `currentTime: number` _readonly_
+- `listener: AudioListener` _readonly_
 
-## Test API Interfaces
-#### $name
-#### $context
-#### $process(duration)
-Advance audio processing with the specified duration.
+## Methods
+- `createBuffer(numberOfChannels: number, length: number, sampleRate: number): AudioBuffer`
+- `decodeAudioData(audioData: ArrayBuffer, successCallback: function, errorCallback: function): void`
+- `createBufferSource(): AudioBufferSource`
+- `createMediaElementSource(): MediaElementAudioSourceNode `
+- `createMediaStreamSource(): MediaStreamAudioSourceNode`
+- `createMediaStreamDestination(): MediaStreamAudioDestinationNode`
+- `createScriptProcessor(bufferSize: number, numberOfInputChannels: number, numberOfOutputChannels: number): ScriptProcessorNode`
+- `createAnalyser(): AnalyserNode`
+- `createGain(): GainNode`
+- `createDelay(): DelayNode`
+- `createBiquadFilter(): BiquadFilterNode`
+- `createWaveShaper(): WaveShaperNode`
+- `createPanner(): PannerNode`
+- `createConvolver(): ConvolverNode`
+- `createChannelSplitter(numberOfOutputs: number): ChannelSplitterNode`
+- `createChannelMerger(numberOfInputs: number): ChannelMergerNode`
+- `createDynamicsCompressor(): DynamicsCompressorNode`
+- `createOscillator(): OscillatorNode`
+- `createPeriodicWave(real: Float32Array, imag: Float32Array): PeriodicWave`
 
-#### $processTo(time)
-Advance audio processing to the specified time. `time` format should be `MM:SS.sss`
+## Test API
+- `$name: string`
+- `$context: AudioContext`
+- `$process(duration: number): void`
+  - Advance audio processing with the specified duration.
+- `$processTo(time: string): void`
+  - Advance audio processing to the specified time. `time` format should be `MM:SS.sss`
+- `$reset(): void`
+  - Reset this context
 
-#### $reset()
-Reset this context.
-
-## JSON
+### JSON
 ```javascript
 {
   "name": "AudioDestinationNode",
