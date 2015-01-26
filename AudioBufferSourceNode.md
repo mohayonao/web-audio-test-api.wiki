@@ -1,12 +1,12 @@
 http://www.w3.org/TR/webaudio/#AudioBufferSourceNode-section
 
 ## Properties
-- `buffer: AudioBuffer|null`
+- `buffer: AudioBuffer | null`
 - `playbackRate: AudioParam` _readonly_
 - `loop: boolean`
 - `loopStart: number`
 - `loopEnd: number`
-- `onended: function|null`
+- `onended: function | null`
 
 ## Methods
 - `start([when: number], [offset: number], [duration: number]): void`
