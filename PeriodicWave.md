@@ -1,8 +1,6 @@
 http://www.w3.org/TR/webaudio/#PeriodicWave
 
-## API Interfaces
-
-## Test API Interfaces
-#### $name
-#### $real
-#### $imag
+## Test API
+- `$name: string` _readonly_
+- `$real: Float32Array`
+- `$imag: Float32Array`
