@@ -1,9 +1,9 @@
 http://www.w3.org/TR/webaudio/#GainNode
 
-## API Interfaces
-#### gain
+## Properties
+- `gain: AudioParam` _readonly_
 
-## Test API Interfaces
+## Test API
 
 ## JSON
 ```javascript
