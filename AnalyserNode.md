@@ -1,18 +1,20 @@
 http://www.w3.org/TR/webaudio/#AnalyserNode
 
-## API Interfaces
-#### fftSize
-#### frequencyBinCount
-#### minDecibels
-#### maxDecibels
-#### smoothingTimeConstant
-#### getFloatFrequencyData(array)
-#### getByteFrequencyData(array)
-#### getByteTimeDomainData(array)
+## Properties
+- `fftSize: number`
+- `frequencyBinCount: number` _readonly_
+- `minDecibels: number`
+- `maxDecibels: number`
+- `smoothingTimeConstant: number`
 
-## Test API Interfaces
+## Methods
+- `getFloatFrequencyData(array: Float32Array): void`
+- `getByteFrequencyData(array: Uint8Array): void`
+- `getByteTimeDomainData(array: Uint8Array): void`
 
-## JSON
+## Test API
+
+### JSON
 ```javascript
 {
   "name": "AnalyserNode",
