@@ -28,8 +28,8 @@ http://www.w3.org/TR/webaudio/#AudioContext-section
 - `createPeriodicWave(real: Float32Array, imag: Float32Array): PeriodicWave`
 
 ## Test API
-- `$name: string`
-- `$context: AudioContext`
+- `$name: string` _readonly_
+- `$context: AudioContext` _readonly_
 - `$process(duration: number): void`
   - Advance audio processing with the specified duration.
 - `$processTo(time: string): void`
