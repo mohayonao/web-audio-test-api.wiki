@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioContext](AudioContext)
+
 ## Properties
 - `destination: AudioDestination` _readonly_
 - `sampleRate: number` _readonly_
