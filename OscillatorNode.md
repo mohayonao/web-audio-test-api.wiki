@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioNode](AudioNode) > [OscillatorNode](OscillatorNode)
+
 ## Properties
 _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `type: enum { "sine", "square", "sawtooth", "triangle", "custom" }`
