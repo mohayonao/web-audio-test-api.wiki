@@ -1,5 +1,5 @@
 ## Properties
-_Inherits properties from its parent, [Event](https://developer.mozilla.org/docs/Web/API/Event)._
+_Inherits properties from its parent, [Event](Event#properties)._
 - `playbackTime: number`
 - `inputBuffer: AudioBuffer`
 - `outputBuffer: AudioBuffer`
