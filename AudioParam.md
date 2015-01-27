@@ -1,5 +1,3 @@
-http://www.w3.org/TR/webaudio/#AudioParam
-
 ## Properties
 - `value: number`
 - `defaultValue: number` _readonly_
@@ -28,3 +26,7 @@ http://www.w3.org/TR/webaudio/#AudioParam
   "inputs": []
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#AudioParam
+- https://developer.mozilla.org/docs/Web/API/AudioNode
