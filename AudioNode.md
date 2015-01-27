@@ -7,7 +7,7 @@
 - `channelInterpretation: enum { "speakers", "discrete" }`
 
 ## Methods
-_Also implements methods from the interface [EventTarget](https://developer.mozilla.org/docs/Web/API/EventTarget)._
+_Also implements methods from the interface [EventTarget](EventTarget#methods)._
 - `connect(destination: AudioNode, [output:number], [input:number]): void`
 - `connect(destination: AudioParam, [output:number]): void`
 - `disconnect([output: number]): void`
