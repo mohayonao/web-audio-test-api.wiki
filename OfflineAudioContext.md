@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioContext](AudioContext) > [OfflineAudioContext](OfflineAudioContext)
+
 ## Properties
 _Implements properties from its parent, [AudioContext](audiocontext#properties)_.
 
