@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioNode](AudioNode) > [WaveShaperNode](WaveShaperNode)
+
 ## Properties
 _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `curve: Float32Array | curve`
