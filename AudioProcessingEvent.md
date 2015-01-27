@@ -1,3 +1,5 @@
+Object > [Event](Event) > [AudioProcessingEvent](AudioProcessingEvent)
+
 ## Properties
 _Inherits properties from its parent, [Event](Event#properties)._
 - `playbackTime: number`
