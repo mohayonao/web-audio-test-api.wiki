@@ -1,3 +1,5 @@
+Object > [Event](Event) > [OfflineAudioCompletionEvent](OfflineAudioCompletionEvent)
+
 ## Properties
 _Inherits properties from its parent, [Event](event#properties)._
 - `renderedBuffer: ArrayBuffer` _readonly_
