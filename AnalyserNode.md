@@ -1,4 +1,4 @@
-> Object > [EventTarget](EventTarget) > [AudioNode](AudioNode) > [AnalyserNode](AnalyserNode)
+Object > [EventTarget](EventTarget) > [AudioNode](AudioNode) > [AnalyserNode](AnalyserNode)
 
 ## Properties
 _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
