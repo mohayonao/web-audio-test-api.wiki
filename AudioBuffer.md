@@ -1,5 +1,3 @@
-http://www.w3.org/TR/webaudio/#AudioBuffer
-
 ## Properties
 - `sampleRate: number` _readonly_
 - `length: number` _readonly_
@@ -21,3 +19,7 @@ http://www.w3.org/TR/webaudio/#AudioBuffer
   "numberOfChannels": numberOfChannels
 }
 ```
+
+## References
+- http://www.w3.org/TR/webaudio/#AudioBuffer
+- https://developer.mozilla.org/docs/Web/API/AudioBuffer
