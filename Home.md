@@ -1,5 +1,5 @@
 ## Classes
-- object
+- Object
   - [AudioBuffer](AudioBuffer)
   - [AudioListener](AudioListener)
   - [Event](Event)
