@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioNode](AudioNode) > [ChannelMergerNode](ChannelMergerNode)
+
 ## Properties
 _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 
