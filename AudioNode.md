@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioNode](AudioNode)
+
 ## Properties
 - `context: AudioContext` _readonly_
 - `numberOfInputs: number` _readonly_
