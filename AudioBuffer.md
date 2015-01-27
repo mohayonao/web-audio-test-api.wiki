@@ -1,3 +1,5 @@
+Object > [AudioBuffer](AudioBuffer)
+
 ## Properties
 - `sampleRate: number` _readonly_
 - `length: number` _readonly_
