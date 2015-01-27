@@ -5,7 +5,7 @@
 - `listener: AudioListener` _readonly_
 
 ## Methods
-_Also implements methods from the interface [EventTarget](https://developer.mozilla.org/docs/Web/API/EventTarget)._
+_Also implements methods from the interface [EventTarget](EventTarget#methods)._
 - `createBuffer(numberOfChannels: number, length: number, sampleRate: number): AudioBuffer`
 - `decodeAudioData(audioData: ArrayBuffer, successCallback: function, errorCallback: function): void`
 - `createBufferSource(): AudioBufferSource`
