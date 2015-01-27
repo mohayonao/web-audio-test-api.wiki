@@ -1,7 +1,9 @@
 ## Properties
 _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `bufferSize: number` _readonly_
-- `onaudioprocess: function | null`
+
+### Event handlers
+- `onaudioprocess`
 
 ## Methods
 _Inherits methods from its parent, [AudioNode](AudioNode#methods)._
