@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioNode](AudioNode) > [GainNode](GainNode)
+
 ## Properties
 _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `gain: AudioParam` _readonly_
