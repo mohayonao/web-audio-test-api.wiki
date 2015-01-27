@@ -1,3 +1,5 @@
+Object > [EventTarget](EventTarget) > [AudioNode](AudioNode) > [PannerNode](PannerNode)
+
 ## Properties
 _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `panningModel: enum { "equalpower", "HRTF" }`
