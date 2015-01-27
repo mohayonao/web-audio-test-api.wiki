@@ -1,5 +1,3 @@
-http://www.w3.org/TR/webaudio/#AudioProcessingEvent-section
-
 ## Properties
 _Inherits properties from its parent, [Event](https://developer.mozilla.org/docs/Web/API/Event)._
 - `playbackTime: number`
