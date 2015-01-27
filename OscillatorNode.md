@@ -3,7 +3,9 @@ _Inherits properties from its parent, [AudioNode](AudioNode#properties)._
 - `type: enum { "sine", "square", "sawtooth", "triangle", "custom" }`
 - `frequency: AudioParam`
 - `detune: AudioParam`
-- `onended: function | null`
+
+### Event handlers
+- `onended`
 
 ## Methods
 _Inherits methods from its parent, [AudioNode](AudioNode#methods)._
