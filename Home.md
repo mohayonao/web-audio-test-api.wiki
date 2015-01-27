@@ -25,4 +25,4 @@
       - [PannerNode](PannerNode)
       - [ScriptProcessorNode](ScriptProcessorNode)
       - [WaveShaperNode](WaveShaperNode)
-  - [PeriodicWave]
+  - [PeriodicWave](PeriodicWave)
