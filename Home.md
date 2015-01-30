@@ -1,3 +1,6 @@
+## Web Audio API Specification
+- http://webaudio.github.io/web-audio-api/
+
 ## Classes
 - Object
   - [AudioBuffer](AudioBuffer)
@@ -25,4 +28,8 @@
       - [PannerNode](PannerNode)
       - [ScriptProcessorNode](ScriptProcessorNode)
       - [WaveShaperNode](WaveShaperNode)
+    - [Element](Element)
+      - [HTMLElement](HTMLElement)
+        - [HTMLMediaElement](HTMLMediaElement)
+      - [MediaStream](MediaStream)
   - [PeriodicWave](PeriodicWave)
